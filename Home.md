@@ -2,4 +2,4 @@
 
 ## Contents
 
-1. ✔️ Software Requirements Specification (SRS)
+1. [✔️ Software Requirements Specification (SRS)](https://github.com/rudyzac/super-duper-calendar/wiki/Specifica-dei-requisiti)
