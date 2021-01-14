@@ -1,3 +1,3 @@
-[✔️ Software Requirements Specification](https://github.com/rudyzac/super-duper-calendar/wiki/%E2%9C%94%EF%B8%8F-Software-Requirements-Specification)
-[💡 Key ideas](https://github.com/rudyzac/super-duper-calendar/wiki/%F0%9F%92%A1-Key-ideas)
-[🗺️ Road map](https://github.com/rudyzac/super-duper-calendar/wiki/%F0%9F%97%BA%EF%B8%8F-Road-map)
+- [✔️ Software Requirements Specification](https://github.com/rudyzac/super-duper-calendar/wiki/%E2%9C%94%EF%B8%8F-Software-Requirements-Specification)
+- [💡 Key ideas](https://github.com/rudyzac/super-duper-calendar/wiki/%F0%9F%92%A1-Key-ideas)
+- [🗺️ Road map](https://github.com/rudyzac/super-duper-calendar/wiki/%F0%9F%97%BA%EF%B8%8F-Road-map)
